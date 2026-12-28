@@ -83,6 +83,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 | [0014-longest-common-prefix](https://github.com/Radhik5v3/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0136-single-number](https://github.com/Radhik5v3/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Radhik5v3/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1800-maximum-ascending-subarray-sum](https://github.com/Radhik5v3/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Radhik5v3/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Radhik5v3/Leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Radhik5v3/Leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
