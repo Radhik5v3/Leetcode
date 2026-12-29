@@ -82,6 +82,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Radhik5v3/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0136-single-number](https://github.com/Radhik5v3/Leetcode/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Radhik5v3/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Radhik5v3/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Radhik5v3/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -127,6 +128,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 | [0202-happy-number](https://github.com/Radhik5v3/Leetcode/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/Radhik5v3/Leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Radhik5v3/Leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Radhik5v3/Leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/Radhik5v3/Leetcode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Radhik5v3/Leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -145,6 +147,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Radhik5v3/Leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Radhik5v3/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/Radhik5v3/Leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3024-type-of-triangle](https://github.com/Radhik5v3/Leetcode/tree/main/3024-type-of-triangle/) | Easy |
@@ -176,6 +179,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 | [0202-happy-number](https://github.com/Radhik5v3/Leetcode/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/Radhik5v3/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/Radhik5v3/Leetcode/tree/main/0263-ugly-number/) | Easy |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Radhik5v3/Leetcode/tree/master/0319-bulb-switcher) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Radhik5v3/Leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Radhik5v3/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
@@ -250,6 +254,7 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 | ------- |
 | [0067-add-binary](https://github.com/Radhik5v3/Leetcode/tree/main/0067-add-binary/) | Easy |
 | [0136-single-number](https://github.com/Radhik5v3/Leetcode/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -282,4 +287,8 @@ Solve LeetCode problems consistently and improve my **DSA & problem-solving skil
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Radhik5v3/Leetcode/tree/master/0319-bulb-switcher) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Radhik5v3/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
